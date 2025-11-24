@@ -1,0 +1,7 @@
+patient_id,date_sequencage,statut_ia,pathologie_suspectee,endometriose_prob,sopk_prob,adenomyose_prob,confiance
+P001,2025-01-12,Risque modéré,Endométriose,0.68,0.12,0.21,0.85
+P001,2025-02-05,Risque élevé,Endométriose,0.82,0.10,0.25,0.90
+P002,2025-02-03,Risque modéré,SOPK,0.35,0.61,0.18,0.88
+P003,2025-02-10,Risque faible,Aucune,0.10,0.12,0.09,0.92
+P004,2025-02-09,Risque élevé,Adénomyose,0.40,0.18,0.79,0.87
+P005,2025-02-08,Risque modéré,Endométriose,0.55,0.22,0.30,0.83

@@ -1,0 +1,6 @@
+[theme]
+primaryColor="#6366F1"             # violet/indigo (accent)
+backgroundColor="#EEF2FF"          # fond violet très clair
+secondaryBackgroundColor="#E0E7FF" # panneaux secondaires
+textColor="#0F172A"                # gris très foncé
+font="sans serif"

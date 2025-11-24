@@ -1,0 +1,7 @@
+patient_id,nom,age,centre,statut_global
+P001,Dupont,32,Clinique A,Suivi
+P002,Martin,41,Clinique B,Suivi
+P003,Lopez,28,Clinique A,En attente
+P004,Nguyen,36,Clinique C,Suivi
+P005,Bernard,39,Clinique B,Suivi
+P0145,Michel,35,Clinique de la Bédoule,En attente
